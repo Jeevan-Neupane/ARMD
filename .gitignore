@@ -1,0 +1,38 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter artifacts
+.ipynb_checkpoints/
+
+# Data and outputs (requested)
+dataset/
+outputs/
+
+# Model weights
+*.pth
+*.pt
+
+# Logs and experiment tracking
+wandb/
+logs/
+
+# Environment / secrets
+.env
+*.env
+
+# Editors / IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Timm / torchvision cache
+~/.cache/

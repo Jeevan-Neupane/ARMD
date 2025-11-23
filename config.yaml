@@ -1,0 +1,16 @@
+datasets:
+  train: dataset/train
+  val: dataset/val
+  test: dataset/test
+training:
+  batch_size: 2
+  epochs: 50
+  patience: 8
+  lr: 0.0001
+  num_workers: 2
+model:
+  name: efficientnet_b4
+  pretrained: true
+paths:
+  output_dir: outputs
+  checkpoint: outputs/best_model.pth
